@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRANSFORMATH | Belajar Rotasi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>TRANSFORMATH</h2>
+                <p>Explore Mathematics</p>
+            </div>
+
+            <nav>
+                <button class="nav-btn active" data-page="home">
+                    Beranda
+                </button>
+
+                <button class="nav-btn" data-page="materi">
+                    Materi
+                </button>
+
+                <button class="nav-btn" data-page="sudut">
+                    Sudut Berarah
+                </button>
+
+                <button class="nav-btn" data-page="rumus">
+                    Rumus Rotasi
+                </button>
+
+                <button class="nav-btn" data-page="contoh">
+                    Contoh Soal
+                </button>
+
+                <button class="nav-btn" data-page="visualisasi">
+                    Visualisasi
+                </button>
+
+                <button class="nav-btn" data-page="kuis">
+                    Kuis
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Mathematics Learning Media</p>
+                <small>TRANSFORMATH © 2026</small>
+            </div>
+        </aside>
+
+
+        <!-- KONTEN UTAMA -->
+        <main class="main-content">
+
+            <!-- BERANDA -->
+            <section id="home" class="page active">
+
+                <div class="hero">
+                    <div class="hero-text">
+                        <span class="label">MATHEMATICS INTERACTIVE LEARNING</span>
+
+                        <h1>
+                            Explore the World of
+                            <span>Rotation</span>
+                        </h1>
+
+                        <p>
+                            Pelajari konsep rotasi dalam transformasi geometri
+                            melalui materi interaktif, contoh soal, visualisasi,
+                            dan kuis matematika.
+                        </p>
+
+                        <button class="primary-btn"
+                            onclick="pindahHalaman('materi')">
+                            Mulai Belajar →
+                        </button>
+                    </div>
+
+                    <div class="hero-decoration">
+                        <div class="circle-decoration">↻</div>
+                    </div>
+                </div>
+
+                <h2 class="section-title">Apa yang Akan Dipelajari?</h2>
+
+                <div class="card-grid">
+
+                    <div class="card">
+                        <div class="card-icon">01</div>
+                        <h3>Konsep Rotasi</h3>
+                        <p>
+                            Memahami pengertian dan karakteristik
+                            rotasi dalam transformasi geometri.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">02</div>
+                        <h3>Sudut Berarah</h3>
+                        <p>
+                            Mengenal arah putaran positif dan
+                            negatif pada rotasi.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">03</div>
+                        <h3>Visualisasi</h3>
+                        <p>
+                            Melihat perubahan posisi bangun datar
+                            melalui animasi rotasi.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">04</div>
+                        <h3>Evaluasi</h3>
+                        <p>
+                            Menguji pemahaman melalui kuis
+                            interaktif dengan skor otomatis.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- MATERI -->
+            <section id="materi" class="page">
+
+                <div class="page-header">
+                    <span class="label">LEARNING MATERIAL</span>
+                    <h1>Konsep Dasar Rotasi</h1>
+                    <p>Mengenal salah satu jenis transformasi geometri.</p>
+                </div>
+
+                <div class="content-card">
+                    <h2>Pengertian Rotasi</h2>
+
+                    <p>
+                        Rotasi adalah transformasi geometri yang memindahkan
+                        setiap titik pada suatu bangun dengan cara memutar
+                        titik tersebut terhadap suatu pusat rotasi dan
+                        sebesar sudut tertentu.
+                    </p>
+
+                    <p>
+                        Dalam rotasi, setiap titik mengalami perubahan posisi,
+                        tetapi bentuk, ukuran, dan jarak antar titik tetap.
+                        Oleh karena itu, rotasi termasuk transformasi
+                        isometri.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h2>Unsur-Unsur Rotasi</h2>
+
+                    <div class="info-grid">
+
+                        <div class="info-box">
+                            <h3>1. Pusat Rotasi</h3>
+                            <p>
+                                Titik yang menjadi pusat atau poros
+                                perputaran suatu bangun.
+                            </p>
+                        </div>
+
+                        <div class="info-box">
+                            <h3>2. Sudut Rotasi</h3>
+                            <p>
+                                Besar sudut yang menentukan sejauh mana
+                                suatu bangun diputar.
+                            </p>
+                        </div>
+
+                        <div class="info-box">
+                            <h3>3. Arah Rotasi</h3>
+                            <p>
+                                Arah perputaran bangun, yaitu searah
+                                atau berlawanan arah jarum jam.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>Sifat-Sifat Rotasi</h2>
+
+                    <ul class="material-list">
+                        <li>Bentuk bangun tidak berubah.</li>
+                        <li>Ukuran bangun tetap sama.</li>
+                        <li>Panjang setiap sisi tetap.</li>
+                        <li>Besar setiap sudut tetap.</li>
+                        <li>Jarak setiap titik terhadap pusat rotasi tetap.</li>
+                    </ul>
+                </div>
+
+            </section>
+
+
+            <!-- SUDUT BERARAH -->
+            <section id="sudut" class="page">
+
+                <div class="page-header">
+                    <span class="label">DIRECTED ANGLE</span>
+                    <h1>Sudut Berarah</h1>
+                    <p>Memahami arah perputaran dalam rotasi.</p>
+                </div>
+
+                <div class="content-card">
+                    <h2>Sudut Positif</h2>
+
+                    <p>
+                        Sudut positif merupakan sudut yang menunjukkan
+                        arah rotasi berlawanan dengan arah jarum jam
+                        (counterclockwise).
+                    </p>
+
+                    <div class="direction-box">
+                        <div class="direction-symbol">↺</div>
+                        <div>
+                            <h3>Rotasi Positif</h3>
+                            <p>Contoh: 90°, 180°, dan 270°.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>Sudut Negatif</h2>
+
+                    <p>
+                        Sudut negatif merupakan sudut yang menunjukkan
+                        arah rotasi searah dengan arah jarum jam
+                        (clockwise).
+                    </p>
+
+                    <div class="direction-box">
+                        <div class="direction-symbol">↻</div>
+                        <div>
+                            <h3>Rotasi Negatif</h3>
+                            <p>Contoh: -90°, -180°, dan -270°.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>Kesimpulan</h2>
+
+                    <p>
+                        Tanda positif dan negatif pada sudut rotasi
+                        menunjukkan arah perputaran, bukan besar
+                        sudut yang berbeda.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- RUMUS -->
+            <section id="rumus" class="page">
+
+                <div class="page-header">
+                    <span class="label">ROTATION FORMULA</span>
+                    <h1>Rumus Rotasi</h1>
+                    <p>Menentukan koordinat bayangan suatu titik.</p>
+                </div>
+
+                <div class="content-card">
+                    <h2>Rotasi terhadap Titik Pusat O(0,0)</h2>
+
+                    <div class="formula">
+                        <p>Rotasi sebesar 90°:</p>
+                        <strong>(x, y) → (-y, x)</strong>
+                    </div>
+
+                    <div class="formula">
+                        <p>Rotasi sebesar 180°:</p>
+                        <strong>(x, y) → (-x, -y)</strong>
+                    </div>
+
+                    <div class="formula">
+                        <p>Rotasi sebesar 270°:</p>
+                        <strong>(x, y) → (y, -x)</strong>
+                    </div>
+
+                    <div class="formula">
+                        <p>Rotasi sebesar -90°:</p>
+                        <strong>(x, y) → (y, -x)</strong>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>Rotasi dengan Sudut Sembarang</h2>
+
+                    <p>
+                        Jika suatu titik P(x,y) dirotasikan sebesar sudut
+                        θ terhadap titik pusat O(0,0), maka:
+                    </p>
+
+                    <div class="formula">
+                        <strong>
+                            x' = x cos θ - y sin θ
+                        </strong>
+                    </div>
+
+                    <div class="formula">
+                        <strong>
+                            y' = x sin θ + y cos θ
+                        </strong>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>Rotasi dengan Pusat (a,b)</h2>
+
+                    <p>
+                        Jika pusat rotasi tidak berada di titik asal,
+                        yaitu O(a,b), rumus rotasinya menjadi:
+                    </p>
+
+                    <div class="formula">
+                        <strong>
+                            x' = a + (x-a) cos θ - (y-b) sin θ
+                        </strong>
+                    </div>
+
+                    <div class="formula">
+                        <strong>
+                            y' = b + (x-a) sin θ + (y-b) cos θ
+                        </strong>
+                    </div>
+
+                    <p>
+                        Rumus ini dapat digunakan untuk merotasi bangun
+                        datar terhadap pusat rotasi mana pun.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- CONTOH SOAL -->
+            <section id="contoh" class="page">
+
+                <div class="page-header">
+                    <span class="label">EXAMPLE PROBLEMS</span>
+                    <h1>Contoh Soal Rotasi</h1>
+                    <p>Pelajari penerapan rumus rotasi berikut.</p>
+                </div>
+
+                <div class="content-card">
+                    <h2>Contoh Soal 1</h2>
+
+                    <p>
+                        Titik A(2,3) dirotasikan sebesar 90° berlawanan
+                        arah jarum jam terhadap titik pusat O(0,0).
+                        Tentukan koordinat bayangannya!
+                    </p>
+
+                    <h3>Pembahasan:</h3>
+
+                    <p>Diketahui:</p>
+
+                    <ul class="material-list">
+                        <li>x = 2</li>
+                        <li>y = 3</li>
+                        <li>θ = 90°</li>
+                    </ul>
+
+                    <p>Gunakan rumus rotasi 90°:</p>
+
+                    <div class="formula">
+                        <strong>(x,y) → (-y,x)</strong>
+                    </div>
+
+                    <p>Substitusikan koordinat titik A:</p>
+
+                    <div class="formula">
+                        <strong>(2,3) → (-3,2)</strong>
+                    </div>
+
+                    <p class="answer">
+                        Jadi, bayangan titik A adalah A'(-3,2).
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h2>Contoh Soal 2</h2>
+
+                    <p>
+                        Titik B(4,2) dirotasikan sebesar 90° terhadap
+                        pusat rotasi P(1,1). Tentukan koordinat
+                        bayangannya!
+                    </p>
+
+                    <h3>Pembahasan:</h3>
+
+                    <p>Diketahui:</p>
+
+                    <ul class="material-list">
+                        <li>(x,y) = (4,2)</li>
+                        <li>(a,b) = (1,1)</li>
+                        <li>θ = 90°</li>
+                    </ul>
+
+                    <p>Gunakan rumus:</p>
+
+                    <div class="formula">
+                        <strong>
+                            x' = a + (x-a) cos θ - (y-b) sin θ
+                        </strong>
+                    </div>
+
+                    <div class="formula">
+                        <strong>
+                            y' = b + (x-a) sin θ + (y-b) cos θ
+                        </strong>
+                    </div>
+
+                    <p>Karena cos 90° = 0 dan sin 90° = 1:</p>
+
+                    <div class="formula">
+                        <strong>
+                            x' = 1 + (4-1)(0) - (2-1)(1) = 0
+                        </strong>
+                    </div>
+
+                    <div class="formula">
+                        <strong>
+                            y' = 1 + (4-1)(1) + (2-1)(0) = 4
+                        </strong>
+                    </div>
+
+                    <p class="answer">
+                        Jadi, bayangan titik B adalah B'(0,4).
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- VISUALISASI -->
+            <section id="visualisasi" class="page">
+
+                <div class="page-header">
+                    <span class="label">INTERACTIVE ROTATION</span>
+                    <h1>Visualisasi Rotasi</h1>
+
+                    <p>
+                        Buat bangun datar sendiri dan lihat bagaimana
+                        bangun tersebut berputar sesuai sudut yang
+                        kamu tentukan.
+                    </p>
+                </div>
+
+                <div class="visual-layout">
+
+                    <!-- INPUT -->
+                    <div class="content-card control-panel">
+
+                        <h2>Pengaturan Bangun</h2>
+
+                        <label for="preset">
+                            Pilih Bentuk Bangun
+                        </label>
+
+                        <select id="preset">
+                            <option value="segitiga">Segitiga</option>
+                            <option value="persegi">Persegi</option>
+                            <option value="persegiPanjang">
+                                Persegi Panjang
+                            </option>
+                            <option value="custom">
+                                Bentuk Sendiri
+                            </option>
+                        </select>
+
+                        <label for="koordinat">
+                            Koordinat Titik Bangun
+                        </label>
+
+                        <textarea id="koordinat"
+                            rows="6"
+                            placeholder="Contoh:
+1,1
+4,1
+3,4"></textarea>
+
+                        <small class="helper">
+                            Masukkan satu titik pada setiap baris
+                            dengan format x,y.
+                        </small>
+
+                        <h2 class="sub-heading">
+                            Pengaturan Rotasi
+                        </h2>
+
+                        <label for="pusatX">
+                            Koordinat Pusat X
+                        </label>
+
+                        <input type="number"
+                            id="pusatX"
+                            value="0"
+                            step="any">
+
+                        <label for="pusatY">
+                            Koordinat Pusat Y
+                        </label>
+
+                        <input type="number"
+                            id="pusatY"
+                            value="0"
+                            step="any">
+
+                        <label for="sudut">
+                            Besar Sudut Rotasi
+                        </label>
+
+                        <input type="number"
+                            id="sudut"
+                            value="90"
+                            min="-360"
+                            max="360"
+                            step="any">
+
+                        <small class="helper">
+                            Positif = berlawanan arah jarum jam.
+                            Negatif = searah jarum jam.
+                        </small>
+
+                        <button class="primary-btn full-btn"
+                            id="btnPutar">
+                            ▶ Animasikan Rotasi
+                        </button>
+
+                        <button class="secondary-btn full-btn"
+                            id="btnUlangiAnimasi"
+                            hidden>
+                            ↻ Putar Ulang Animasi
+                        </button>
+
+                        <button class="secondary-btn full-btn"
+                            id="btnReset">
+                            Reset
+                        </button>
+
+                        <div id="statusAnimasi">
+                            Siap melakukan rotasi.
+                        </div>
+
+                        <p id="error" class="error"></p>
+
+                    </div>
+
+
+                    <!-- GRAFIK -->
+                    <div class="content-card graph-panel">
+
+                        <h2>Bidang Koordinat</h2>
+
+                        <div class="legend">
+                            <span>
+                                <i class="legend-original"></i>
+                                Bangun Awal
+                            </span>
+
+                            <span>
+                                <i class="legend-result"></i>
+                                Hasil Rotasi
+                            </span>
+
+                            <span>
+                                <i class="legend-center"></i>
+                                Pusat Rotasi
+                            </span>
+                        </div>
+
+                        <canvas id="kanvas"
+                            width="700"
+                            height="500"></canvas>
+
+                        <div id="hasil"></div>
+
+                        <div id="pembahasan"
+                            class="explanation-box"></div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- KUIS -->
+            <section id="kuis" class="page">
+
+                <div class="page-header">
+                    <span class="label">INTERACTIVE QUIZ</span>
+                    <h1>Uji Pemahamanmu!</h1>
+
+                    <p>
+                        Kerjakan soal berikut untuk mengetahui
+                        pemahamanmu mengenai rotasi.
+                    </p>
+                </div>
+
+                <div class="quiz-card">
+
+                    <div class="quiz-progress">
+                        <div id="progressBar"></div>
+                    </div>
+
+                    <div class="quiz-info">
+                        <span id="nomorSoal">Soal 1 dari 5</span>
+                        <span id="skorSementara">Skor: 0</span>
+                    </div>
+
+                    <h2 id="pertanyaan">
+                        Pertanyaan akan muncul di sini.
+                    </h2>
+
+                    <div id="pilihanJawaban"></div>
+
+                    <p id="feedback"></p>
+
+                    <button id="btnBerikutnya"
+                        class="primary-btn full-btn"
+                        disabled>
+                        Soal Berikutnya →
+                    </button>
+
+                    <div id="hasilKuis" hidden></div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
