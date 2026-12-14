@@ -848,6 +848,7 @@ function prosesRotasi() {
             document.getElementById("sudut").value
         );
 
+        console.log("Sudut yang dimasukkan:", sudut);
 
         if (!Number.isFinite(a) || !Number.isFinite(b)) {
 
