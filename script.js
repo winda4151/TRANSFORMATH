@@ -844,12 +844,13 @@ function prosesRotasi() {
             document.getElementById("pusatY").value
         );
 
-        const sudut = Number(
-            document.getElementById("inputsudut").value
-        );
+        const inputSudut = document.getElementById("inputsudut");
+        const sudut = Number(inputSudut.value);
 
-        console.log("Sudut yang dimasukkan:", sudut);
 
+        console.log("Elemen input:", inputSudut);
+        console.log("Nilai asli input:", inputSudut.value);
+        console.log("Nilai sudut yang dibaca:", sudut);
         if (!Number.isFinite(a) || !Number.isFinite(b)) {
 
             throw new Error(
