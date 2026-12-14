@@ -845,7 +845,7 @@ function prosesRotasi() {
         );
 
         const sudut = Number(
-            document.getElementById("sudut").value
+            document.getElementById("inputsudut").value
         );
 
         console.log("Sudut yang dimasukkan:", sudut);
@@ -1007,7 +1007,7 @@ document.getElementById("btnReset").addEventListener(
 
         document.getElementById("pusatY").value = 0;
 
-        document.getElementById("sudut").value = 90;
+        document.getElementById("inputsudut").value = 90;
 
 
         document.getElementById("hasil").innerHTML = "";
